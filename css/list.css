@@ -1,0 +1,176 @@
+.list__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.list__title {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.list__sub {
+    font-size: 14px;
+    color: #555;
+}
+
+.filter {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 12px 0;
+    margin-bottom: 12px;
+
+    background: #fff;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.btn--filter {
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    padding: 8px 12px;
+    font-size: 13px;
+    background: #fff;
+}
+
+.btn--filter.active {
+    background: #111;
+    border-color: #111;
+    color: #fff;
+}
+
+.btn--filter:hover {
+    border-color: #111;
+}
+
+.sort {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+.sort__select {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 13px;
+    background: #fff;
+}
+
+.list__empty {
+    display: none;
+    margin-top: 80px;
+    padding: 40px 20px;
+    text-align: center;
+
+    border-radius: 16px;
+    background: #f8f8f8;
+
+    font-size: 14px;
+    font-weight: 700;
+    color: #555;
+}
+
+.product__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+/* list.js 생성 */
+.card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    background: #fff;
+}
+
+.card__link {
+    display: block;
+    color: inherit;
+}
+
+.card__thumb>.card__link {
+    position: absolute;
+    inset: 0;
+}
+
+.card__thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #f3f3f3;
+    overflow: hidden;
+    position: relative;
+}
+
+.card__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.wish__btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 5;
+
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    font-size: 16px;
+
+    border: none;
+    cursor: pointer;
+
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.wish__btn:hover {
+    background: rgba(255, 255, 255, 1);
+}
+
+.card__body {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card__desc {
+    font-size: 12px;
+    color: #777;
+}
+
+.card__title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card__meta {
+    font-size: 13px;
+    color: #666;
+}
+
+.card__price strong {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
